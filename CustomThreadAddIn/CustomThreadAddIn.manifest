@@ -1,0 +1,13 @@
+{
+	"autodeskProduct":	"Fusion",
+	"type":	"addin",
+	"id":	"4c8928c2-28df-4efb-86d3-6e3e1ffb1572",
+	"author":	"Antigravity",
+	"description":	{
+		"":	"3D-Druck optimierte Trapez- und Sägegewinde mit Toleranzen"
+	},
+	"version":	"1.0.0",
+	"runOnStartup":	false,
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
